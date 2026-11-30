@@ -20,7 +20,6 @@
 | Project | What it does |
 |---|---|
 | [Kali MCP Server](https://github.com/burak-bozkir/kali-mcp-server) | Web dashboard + MCP server that lets an AI assistant run Kali pentest tools, with live output and PDF reports |
-| [recon-reporter](https://github.com/burak-bozkir/recon-reporter) | AI-assisted recon: Nmap parsing + LLM next-step suggestions, every command human-approved |
 | [Cybersecurity Blog](https://burak-bozkir.github.io/) | TryHackMe writeups and security notes (Turkish) |
 
 ---
