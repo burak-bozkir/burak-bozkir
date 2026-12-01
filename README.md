@@ -19,7 +19,7 @@
 
 | Project | What it does |
 |---|---|
-| [Kali MCP Server](https://github.com/burak-bozkir/kali-mcp-server) | Web dashboard + MCP server that lets an AI assistant run Kali pentest tools, with live output and PDF reports |
+| [Pentagent](https://github.com/burak-bozkir/Pentagent) | Web dashboard + MCP server that lets an AI assistant run Kali pentest tools, with live output and PDF reports |
 | [Cybersecurity Blog](https://burak-bozkir.github.io/) | TryHackMe writeups and security notes (Turkish) |
 
 ---
