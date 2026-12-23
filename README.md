@@ -2,7 +2,7 @@
 <h3 align="center">Aspiring Penetration Tester · Building AI-powered security tools</h3>
 
 <p align="center">
-  <a href="https://burakbozkir.com/"><img src="https://img.shields.io/badge/Blog-burak--bozkir.github.io-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Blog"></a>
+  <a href="https://burakbozkir.com/"><img src="https://img.shields.io/badge/Blog-burakbozkir.com-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white" alt="Blog"></a>
   <a href="https://tryhackme.com/p/whoisburkee"><img src="https://img.shields.io/badge/TryHackMe-whoisburkee-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
   <img src="https://img.shields.io/badge/Location-Mersin%2C%20Türkiye-C8102E?style=for-the-badge" alt="Location">
 </p>
